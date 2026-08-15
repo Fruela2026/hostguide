@@ -14,17 +14,20 @@ export default function NarancoPage() {
         <p className="mt-4 text-gray-600 leading-relaxed">
           El Monte Naranco alberga algunos de los monumentos más importantes del
           prerrománico asturiano y ofrece unas vistas espectaculares de Oviedo.
+        
         </p>
 
         <div className="mt-8 bg-blue-50 border border-blue-200 rounded-2xl p-5">
           <h2 className="font-bold text-blue-700">
-            🚗 Recomendación de La Llariega
+            🚗 Recomendación La Llariega
           </h2>
 
           <p className="mt-2 text-gray-700 leading-relaxed">
-            Recomendamos subir en coche o taxi. También puedes llegar en autobús
+           Recomendamos subir en coche o taxi. También puedes llegar en autobús
             urbano, aunque el vehículo es la opción más cómoda para disfrutar de
             toda la zona.
+            
+            
           </p>
         </div>
 
@@ -79,7 +82,7 @@ export default function NarancoPage() {
                   <div className="mt-5 bg-amber-50 border border-amber-200 rounded-2xl p-4">
 
                     <h3 className="font-bold text-amber-700">
-                      💬 ¿Sabías que...?
+                      💬 Sabías que...?
                     </h3>
 
                     <p className="mt-2 text-gray-700 leading-relaxed">
@@ -96,7 +99,7 @@ export default function NarancoPage() {
                   rel="noopener noreferrer"
                   className="mt-6 inline-block bg-blue-600 hover:bg-blue-700 text-white font-semibold px-5 py-3 rounded-xl transition"
                 >
-                  📍 Abrir ruta en Google Maps
+                  📍 Abrir en Google Maps
                 </a>
 
               </div>
@@ -130,7 +133,7 @@ export default function NarancoPage() {
           href="/ver"
           className="block mt-10 bg-slate-800 text-white text-center py-4 rounded-2xl font-semibold hover:bg-slate-900 transition"
         >
-          ← Volver a "Qué ver"
+          ← Volver a "qué ver"
         </Link>
 
       </div>

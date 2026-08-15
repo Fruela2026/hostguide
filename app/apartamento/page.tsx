@@ -5,75 +5,293 @@ import { apartamento } from "../../data/apartamento";
 export default function ApartamentoPage() {
   return (
     <main className="min-h-screen bg-slate-100">
-      <div className="max-w-md mx-auto">
+      <div className="max-w-md mx-auto bg-slate-100">
 
-        {/* Foto */}
-        <div className="relative h-44 w-full overflow-hidden rounded-b-3xl">
+        {/* FOTO PRINCIPAL */}
+        <div className="relative w-full h-56 overflow-hidden rounded-b-3xl">
           <Image
-            src="/images/salon.jpeg"
-            alt="La Llariega de Fruela"
+            src="/images/SALON.jpeg"
+            alt="Salón del apartamento"
             fill
             priority
             className="object-cover"
           />
         </div>
 
-        {/* Contenido */}
-        <div className="p-6">
+        {/* CONTENIDO */}
+        <div className="p-4">
 
-          <h1 className="text-3xl font-bold">
-            🏡 {apartamento.nombre}
+          {/* TÍTULO */}
+          <h1 className="text-3xl font-bold text-slate-800">
+            🏠 {apartamento.nombre}
           </h1>
 
-          <p className="text-gray-500 mt-2">
-            Tu hogar en {apartamento.ciudad}
+          <p className="mt-2 text-sm text-gray-500">
+            Su alojamiento en {apartamento.ciudad}
           </p>
 
-          <div className="mt-8 space-y-4">
 
-            <div className="bg-white rounded-2xl shadow-md p-5">
-              <h2 className="font-semibold text-lg">👥 Capacidad</h2>
-              <p className="mt-2 text-gray-600">
-                No están permitidos más de {apartamento.huespedes} huéspedes. Todas las personas alojadas deben estar debidamente registradas.
+          {/* ========================= */}
+          {/* INFORMACIÓN PRINCIPAL */}
+          {/* ========================= */}
+
+          <div className="grid grid-cols-2 gap-3 mt-6">
+
+            {/* DIRECCIÓN */}
+            <div className="bg-white rounded-2xl shadow-sm p-4">
+              <h2 className="font-semibold text-base text-slate-800">
+                📍 Dirección
+              </h2>
+
+              <p className="mt-2 text-sm text-gray-600">
+                Calle Fruela 14, 2º C
               </p>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-md p-5">
-              <h2 className="font-semibold text-lg">🚗 Parking</h2>
-              <p className="mt-2 text-gray-600">
-                Plaza de parking privada incluida en el precio.
-               
-              Dirección: Calle Rosal a la altura del número 50.
-              
+
+            {/* CAPACIDAD */}
+            <div className="bg-white rounded-2xl shadow-sm p-4">
+              <h2 className="font-semibold text-base text-slate-800">
+                👤 Capacidad máxima
+              </h2>
+
+              <p className="mt-2 text-sm text-gray-600">
+                Máximo 3 huéspedes. Todos los huéspedes deben hacer el registro de viajeros ante las autoridades
               </p>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-md p-5">
-              <h2 className="font-semibold text-lg">🕔 Check-in</h2>
-              <p className="mt-2 text-gray-600">
-                A partir de las {apartamento.checkIn}h flexibilizando dependiendo de la disponibilidad del apartamento.
+
+            {/* CHECK-IN / CHECK-OUT */}
+            <div className="bg-white rounded-2xl shadow-sm p-4">
+              <h2 className="font-semibold text-base text-slate-800">
+                🕐 Check-in / Check-out
+              </h2>
+
+              <p className="mt-2 text-sm text-gray-600">
+                Check-in: desde las 17:00h
+              </p>
+
+              <p className="mt-1 text-sm text-gray-600">
+                Check-out: antes de las 11:00h
               </p>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-md p-5">
-              <h2 className="font-semibold text-lg">🕚 Check-out</h2>
-              <p className="mt-2 text-gray-600">
-                Antes de las {apartamento.checkOut}h.
-              </p>
-            </div>
 
-            <div className="bg-white rounded-2xl shadow-md p-5">
-              <h2 className="font-semibold text-lg">📍 Dirección</h2>
-              <p className="mt-2 text-gray-600">
-                {apartamento.direccion}, {apartamento.ciudad}
+            {/* CONTACTO */}
+            <div className="bg-white rounded-2xl shadow-sm p-4">
+              <h2 className="font-semibold text-base text-slate-800">
+                💬 Contacto
+              </h2>
+
+              <p className="mt-2 text-sm text-gray-600">
+                A través del chat de la plataforma de alquiler.
               </p>
             </div>
 
           </div>
 
+
+          {/* ========================= */}
+          {/* GOOGLE MAPS */}
+          {/* ========================= */}
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Calle+Fruela+14+Oviedo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="block mt-4 rounded-2xl bg-slate-700 py-3 px-4 text-center text-white font-semibold hover:bg-slate-800 transition"
+          >
+            📍 Cómo llegar con Google Maps
+          </a>
+
+
+          {/* ========================= */}
+          {/* CÓMO ACCEDER */}
+          {/* ========================= */}
+
+          <div className="mt-10">
+
+            <h2 className="text-2xl font-bold text-slate-800">
+              🔑 Cómo acceder al apartamento
+            </h2>
+
+
+            {/* ========================= */}
+            {/* PUNTO 1 */}
+            {/* ========================= */}
+
+            <div className="mt-7">
+
+              <h3 className="text-lg font-bold text-slate-800">
+                1. Llegada al apartamento
+              </h3>
+
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">
+                El edificio está situado en la{" "}
+                <strong>Calle Fruela, número 14</strong>. Es un edificio
+                 justo al lado de un supermercado
+                llamado <strong>PrimaPrix</strong>, como se muestra en
+                la siguiente imagen.
+              </p>
+
+              {/* FOTO LLEGADA */}
+              <div className="mt-4 overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/llegada.jpeg"
+                  alt="Llegada al apartamento"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+
+            </div>
+
+
+            {/* ========================= */}
+            {/* PUNTO 2 */}
+            {/* ========================= */}
+
+            <div className="mt-8">
+
+              <h3 className="text-lg font-bold text-slate-800">
+                2. Entrada al edificio
+              </h3>
+
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">
+                Una vez delante de la puerta del edificio, pongase en
+                contacto conmigo a través del chat de la plataforma de
+                alquiler y le abriré de forma remota.
+              </p>
+
+              <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+                Ya dentro del edificio, suba las escaleras y acceda por la puerta de la izquierda.
+                
+                
+              </p>
+
+              {/* FOTO ENTRADA EDIFICIO 1 */}
+              <div className="mt-4 overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/entrada-edificio-1.jpg"
+                  alt="Entrada al edificio"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+
+              <p className="mt-4 text-sm text-gray-600 leading-relaxed">
+                Tras pasar esa puerta encontrará un ascensor a la
+                izquierda. Sin embargo, le recomiendo utilizar el que
+                está más al fondo, también a la izquierda, ya que le
+                llevará de forma más directa al apartamento.
+              </p>
+
+              {/* IMPORTANTE: ANTES DE LA FOTO */}
+              <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+                <strong>Suba al segundo piso.</strong>
+              </p>
+
+              {/* FOTO ENTRADA EDIFICIO 2 */}
+              <div className="mt-4 overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/entrada-edificio-2.jpeg"
+                  alt="Ascensor y acceso al segundo piso"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+
+            </div>
+
+
+            {/* ========================= */}
+            {/* PUNTO 3 */}
+            {/* ========================= */}
+
+            <div className="mt-8">
+
+              <h3 className="text-lg font-bold text-slate-800">
+                3. Acceso al apartamento
+              </h3>
+
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">
+                El apartamento es el <strong>2C</strong> y está
+                identificado con un cartel azul con la licencia
+                <strong> VUT</strong>, situado en la parte superior
+                izquierda de la puerta.
+              </p>
+
+              {/* FOTO PUERTA APARTAMENTO 1 */}
+              <div className="mt-4 overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/puerta-apartamento-1.jpeg"
+                  alt="Puerta del apartamento 2C"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+
+              <p className="mt-4 text-sm text-gray-600 leading-relaxed">
+                Una vez localizada la puerta, vuelva a escribirme
+                a través del chat de la plataforma de alquiler y
+                le abriré también de forma remota.
+              </p>
+
+              {/* FOTO PUERTA APARTAMENTO 2 */}
+              <div className="mt-4 overflow-hidden rounded-2xl">
+                <Image
+                  src="/images/puerta-apartamento-2.jpeg"
+                  alt="Acceso a la puerta del apartamento"
+                  width={800}
+                  height={600}
+                  className="w-full h-auto object-cover"
+                />
+              </div>
+
+            </div>
+
+
+            {/* ========================= */}
+            {/* PUNTO 4 */}
+            {/* ========================= */}
+
+            <div className="mt-8">
+
+              <h3 className="text-lg font-bold text-slate-800">
+                4. Dentro del apartamento
+              </h3>
+
+              <p className="mt-2 text-sm text-gray-600 leading-relaxed">
+                Una vez dentro encontrará{" "}
+                <strong>dos juegos de llaves</strong> sobre la mesa
+                del comedor, en el salón. Cada juego de llaves está compuesto por una llave para el acceso al edificio 
+              y otra para la puerta del apartamento.
+              </p>
+
+              <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+                También encontrará allí la{" "}
+                <strong>llave de acceso al parking </strong>,
+                en caso de que vaya a hacer uso de él (Bajo petición)
+              </p>
+
+              
+
+            </div>
+
+          </div>
+
+
+          {/* ========================= */}
+          {/* VOLVER AL INICIO */}
+          {/* ========================= */}
+
           <Link
             href="/"
-            className="block mt-8 rounded-2xl bg-slate-600 py-4 text-center text-white font-semibold hover:bg-blue-700 transition"
+            className="block mt-10 rounded-2xl bg-slate-700 py-3 text-center text-white font-semibold hover:bg-slate-800 transition"
           >
             ← Volver al inicio
           </Link>

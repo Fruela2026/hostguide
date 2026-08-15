@@ -10,9 +10,9 @@ export default function ParkingPage() {
           🚗 Parking privado
         </h1>
 
-        <p className="text-center text-gray-600 mt-3 mb-8">
-          El apartamento dispone de una plaza de garaje privada situada en el
-          una calle perpendicular. Sigue estos pasos para acceder sin problemas.
+        <p className="text-gray-600 mt-3 mb-8">
+          El apartamento dispone de una plaza de garaje privada situada en 
+          una calle perpendicular próxima al apartamento. Siga estos pasos para acceder sin problemas.
         </p>
 
         {/* TARJETA 1 */}
@@ -34,7 +34,7 @@ export default function ParkingPage() {
             </h2>
 
             <p className="mt-4 text-gray-600 leading-7">
-              El acceso al garaje es el la calle Rosal a la altura del número 50.
+              El acceso al garaje está en la calle Rosal a la altura del número 50.
               El portón tiene pintado un grafitti de color verde.
             </p>
 
@@ -61,8 +61,8 @@ export default function ParkingPage() {
             </h2>
 
             <p className="mt-4 text-gray-600 leading-7">
-              Introduce la llave en la cerradura situada al lado izquierdo de la puerta de
-              entrada y gírala hasta que la puerta comience a abrirse. Espera
+              Introduzca la llave en la cerradura situada al lado izquierdo de la puerta de
+              entrada y gírela hasta que la puerta comience a abrirse. Espere
               siempre a que se abra completamente antes de acceder.
             </p>
 
@@ -89,8 +89,8 @@ export default function ParkingPage() {
             </h2>
 
             <p className="mt-4 text-gray-600 leading-7">
-              Una vez dentro del garaje continúa despacio siguiendo el pasillo
-              hasta llegar a la plaza reservada para el apartamento. La verás 
+              Una vez dentro del garaje continúe despacio siguiendo el pasillo
+              hasta llegar a la plaza reservada para el apartamento. La verá 
               nada más llegar a la zona de aparcamiento a la izquierda, es la número 29.
             </p>
 
@@ -116,7 +116,7 @@ export default function ParkingPage() {
             </h2>
 
             <p className="mt-4 text-gray-600 leading-7">
-              Esta es la plaza reservada para el apartamento, la número 29. Puedes utilizarla
+              Esta es la plaza reservada para el apartamento, la número 29. Puede utilizarla
               durante toda tu estancia.
             </p>
 
@@ -143,9 +143,11 @@ export default function ParkingPage() {
             </h2>
 
             <p className="mt-4 text-gray-600 leading-7">
-              Para salir del garaje utiliza la llave en la cerradura situada
-              antes de la puerta de salida a la izquierda. Espera a que la puerta esté
-              completamente abierta antes de incorporarte a la calle.
+              Para salir del garaje y se abra el portón, introduzca la llave en la cerradura situada
+              antes de la puerta de salida a la izquierda. Espere a que la puerta esté
+              completamente abierta antes de incorporarse a la calle.
+              
+              NOTA IMPORTANTE: No existe un acceso peatonal al parking, la salida es por el mismo lugar por el que se accede con el coche. La llave de acceso abre también la puerta del portón para acceder caminando.
             </p>
 
           </div>
@@ -156,7 +158,7 @@ export default function ParkingPage() {
           href="https://www.google.com/maps/place/C.+Rosal,+50,+33009+Oviedo,+Asturias/"
           target="_blank"
           rel="noopener noreferrer"
-          className="block bg-green-600 text-white text-center py-4 rounded-2xl font-semibold hover:bg-green-700 transition"
+          className="inline-flex items-center bg-blue-600 text-white px-6 py-4 rounded-2xl font-semibold hover:bg-blue-700 transition"
         >
           📍 Abrir ubicación del parking en Google Maps
         </a>

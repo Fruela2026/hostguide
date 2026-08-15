@@ -30,7 +30,7 @@ export const transporte: Transporte[] = [
     id: 3,
     nombre: "Estación de Autobuses",
     descripcion:
-      "Conexiones con toda Asturias y numerosas ciudades españolas.",
+      "Conexiones con toda Asturias y numerosas ciudades españolas. La compañia de transportes ALSA ofrece conexión con el Aeropuerto de Asturias",
     imagen: "/images/transporte/autobuses.jpg",
     maps: "https://www.google.com/maps/search/?api=1&query=Estación+de+Autobuses+Oviedo",
   },

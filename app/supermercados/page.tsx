@@ -102,7 +102,7 @@ export default function SupermercadosPage() {
           href="/"
           className="block mt-10 bg-slate-800 text-white text-center py-4 rounded-2xl font-semibold hover:bg-slate-900 transition"
         >
-          ← Volver a la guía
+          ← Volver al inicio
         </Link>
 
       </div>
