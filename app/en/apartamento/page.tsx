@@ -98,44 +98,6 @@ export default function ApartamentoPage() {
             📍 Get directions with Google Maps
           </a>
 
-          {/* GOOGLE MAPS WARNING */}
-
-          <div className="mt-5 bg-white border border-red-200 rounded-2xl shadow-sm p-4">
-
-            <h2 className="text-lg font-bold text-red-700">
-              ⚠️ IMPORTANT: GOOGLE MAPS ERROR
-            </h2>
-
-            <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-              Google Maps makes an error when directing you to the apartment's address. It assumes that the street is restricted to authorised access because there is a sign at the entrance indicating this, and it therefore directs you to a nearby car park.
-            </p>
-
-            <p className="mt-3 text-sm text-gray-700 leading-relaxed">
-              Guests are allowed to access the street, so please do not follow Google Maps directions. Once you have gone down Calle Marqués de Santacruz, you can turn directly right, as shown by the red arrow in the image, and avoid taking the detour marked in green.
-            </p>
-
-            <div className="mt-4 overflow-hidden rounded-xl">
-              <Image
-                src="/images/google-maps-error.jpg.jpeg"
-                alt="Incorrect Google Maps directions"
-                width={800}
-                height={600}
-                className="w-full h-auto object-cover"
-              />
-            </div>
-
-            <div className="mt-4 overflow-hidden rounded-xl">
-              <Image
-                src="/images/google-maps-ruta-correcta.jpg.jpeg"
-                alt="Correct route to the apartment"
-                width={800}
-                height={600}
-                className="w-full h-auto object-cover"
-              />
-            </div>
-
-          </div>
-
           {/* HOW TO ACCESS */}
 
           <div className="mt-10">
