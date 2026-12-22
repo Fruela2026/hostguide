@@ -106,7 +106,8 @@ export default function ApartamentoPage() {
             {/* FOTO ERROR GOOGLE MAPS */}
             <div className="mt-4 overflow-hidden rounded-xl">
               <Image
-                src="/images/google-maps-error.jpg"
+                src="/images/google-maps-error.jpg.jpeg
+               "
                 alt="Error en las indicaciones de Google Maps"
                 width={800}
                 height={600}
@@ -117,7 +118,7 @@ export default function ApartamentoPage() {
             {/* FOTO RUTA CORRECTA */}
             <div className="mt-4 overflow-hidden rounded-xl">
               <Image
-                src="/images/google-maps-ruta-correcta.jpg"
+                src="/images/google-maps-ruta-correcta.jpg.jpeg"
                 alt="Ruta correcta para llegar al apartamento"
                 width={800}
                 height={600}
