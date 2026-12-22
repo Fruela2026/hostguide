@@ -17,6 +17,51 @@ export default function ParkingPage() {
           para acceder sin problemas.
         </p>
 
+        {/* AVISO IMPORTANTE GOOGLE MAPS */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
+          <div className="p-6">
+
+            <h2 className="text-2xl font-bold text-red-700">
+              ⚠️ IMPORTANTE: ERROR DE GOOGLE MAPS
+            </h2>
+
+            <p className="mt-4 text-gray-700 leading-7">
+              Google Maps comete un error al enviarle a la dirección del
+              apartamento. Entiende que es una calle de acceso restringido,
+              ya que así lo indica una señal en la entrada de la calle, y
+              le envía a un parking cercano.
+            </p>
+
+            <p className="mt-3 text-gray-700 leading-7">
+              Los huéspedes tienen acceso a la calle, por lo que no deben
+              seguir las indicaciones de Google Maps. Una vez bajada la
+              Calle Marqués de Santacruz pueden girar directamente a la
+              derecha, como muestra la flecha roja de la imagen, y evitar
+              dar el rodeo marcado en verde.
+            </p>
+
+          </div>
+
+          <Image
+            src="/images/google-maps-error.jpg.jpeg"
+            alt="Indicaciones incorrectas de Google Maps"
+            width={800}
+            height={600}
+            className="w-full h-auto object-cover"
+          />
+
+          <Image
+            src="/images/google-maps-ruta-correcta.jpg.jpeg"
+            alt="Ruta correcta para llegar al apartamento"
+            width={800}
+            height={600}
+            className="w-full h-auto object-cover"
+          />
+
+        </div>
+
         {/* TARJETA 1 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
