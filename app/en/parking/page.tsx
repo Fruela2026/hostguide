@@ -17,18 +17,58 @@ export default function ParkingPage() {
           steps to access it without any problems.
         </p>
 
+        {/* IMPORTANT GOOGLE MAPS WARNING */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
+          <div className="p-6">
+
+            <h2 className="text-2xl font-bold text-red-700">
+              ⚠️ IMPORTANT: GOOGLE MAPS ERROR
+            </h2>
+
+            <p className="mt-4 text-gray-700 leading-7">
+              Google Maps makes an error when directing you to the
+              apartment's address. It assumes that the street is
+              restricted to authorised access because there is a sign
+              at the entrance indicating this, and it therefore directs
+              you to a nearby car park.
+            </p>
+
+            <p className="mt-3 text-gray-700 leading-7">
+              Guests are allowed to access the street, so please do not
+              follow Google Maps directions. Once you have gone down
+              Calle Marqués de Santacruz, you can turn directly right,
+              as shown by the red arrow in the image, and avoid taking
+              the detour marked in green.
+            </p>
+
+          </div>
+
+          <Image
+            src="/images/google-maps-error.jpg.jpeg"
+            alt="Incorrect Google Maps directions"
+            width={800}
+            height={600}
+            className="w-full h-auto object-cover"
+          />
+
+          <Image
+            src="/images/google-maps-ruta-correcta.jpg.jpeg"
+            alt="Correct route to the apartment"
+            width={800}
+            height={600}
+            className="w-full h-auto object-cover"
+          />
+
+        </div>
+
         {/* STEP 1 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-          <Image
-            src="/images/parking-antes-de-ir.jpg"
-            alt="Location of the apartment and recommended parking area"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               1. Before going to the parking garage
             </h2>
@@ -45,21 +85,25 @@ export default function ParkingPage() {
               Never drive into this pedestrian street, as there are
               cameras and you may receive a fine.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 2 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-llaves.jpg"
-            alt="Parking key with a red sticker"
+            src="/images/parking-antes-de-ir.jpg"
+            alt="Location of the apartment and recommended parking area"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 2 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               2. Collecting the keys
             </h2>
@@ -70,21 +114,25 @@ export default function ParkingPage() {
               Once you have collected it, you can go back to your car
               and drive to the parking garage.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 3 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-entrada.jpeg"
-            alt="Parking entrance"
+            src="/images/parking-llaves.jpg"
+            alt="Parking key with a red sticker"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 3 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               3. Parking entrance
             </h2>
@@ -93,21 +141,25 @@ export default function ParkingPage() {
               The garage entrance is on Calle Rosal, near number 50.
               The entrance gate has a green graffiti design painted on it.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 4 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-llave-entrada.jpeg"
-            alt="Entrance key"
+            src="/images/parking-entrada.jpeg"
+            alt="Parking entrance"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 4 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               4. Opening the gate
             </h2>
@@ -118,21 +170,25 @@ export default function ParkingPage() {
               open. Always wait until it is completely open before
               driving in.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 5 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-acceso.jpeg"
-            alt="Access inside the garage"
+            src="/images/parking-llave-entrada.jpeg"
+            alt="Entrance key"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 5 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               5. Inside the garage
             </h2>
@@ -143,21 +199,25 @@ export default function ParkingPage() {
               apartment. You will find it as soon as you reach the
               parking area, on your left. It is number 29.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 6 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-plaza.jpeg"
-            alt="Private parking space"
+            src="/images/parking-acceso.jpeg"
+            alt="Access inside the garage"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 6 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               6. Your parking space
             </h2>
@@ -166,21 +226,25 @@ export default function ParkingPage() {
               This is the parking space reserved for the apartment,
               number 29. You can use it throughout your stay.
             </p>
+
           </div>
-        </div>
 
-        {/* STEP 7 */}
-
-        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
           <Image
-            src="/images/parking-llave-salida.jpeg"
-            alt="Exit key"
+            src="/images/parking-plaza.jpeg"
+            alt="Private parking space"
             width={900}
             height={600}
             className="w-full h-auto"
           />
 
+        </div>
+
+        {/* STEP 7 */}
+
+        <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
+
           <div className="p-6">
+
             <h2 className="text-2xl font-bold">
               7. Leaving the garage
             </h2>
@@ -195,7 +259,17 @@ export default function ParkingPage() {
               exit as cars. The entrance key also opens the gate if you
               need to enter on foot.
             </p>
+
           </div>
+
+          <Image
+            src="/images/parking-llave-salida.jpeg"
+            alt="Exit key"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
+
         </div>
 
         <a
@@ -208,7 +282,7 @@ export default function ParkingPage() {
         </a>
 
         <Link
-          href="/"
+          href="/en"
           className="block mt-5 bg-slate-800 text-white text-center py-4 rounded-2xl font-semibold hover:bg-slate-900 transition"
         >
           ← Back to the guide
