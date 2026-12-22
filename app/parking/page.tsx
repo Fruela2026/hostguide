@@ -66,14 +66,6 @@ export default function ParkingPage() {
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
 
-          <Image
-            src="/images/parking-antes-de-ir.jpg"
-            alt="Ubicación del apartamento y zona recomendada para aparcar en la calle Fruela"
-            width={900}
-            height={1400}
-            className="w-full h-auto"
-          />
-
           <div className="p-6">
 
             <h2 className="text-2xl font-bold">
@@ -112,19 +104,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-antes-de-ir.jpg"
+            alt="Ubicación del apartamento y zona recomendada para aparcar en la calle Fruela"
+            width={900}
+            height={1400}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 2 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-llaves.jpg"
-            alt="Llaves del apartamento y llave del parking identificada en rojo"
-            width={900}
-            height={1400}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -144,19 +136,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-llaves.jpg"
+            alt="Llaves del apartamento y llave del parking identificada en rojo"
+            width={900}
+            height={1400}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 3 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-entrada.jpeg"
-            alt="Entrada del parking"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -172,19 +164,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-entrada.jpeg"
+            alt="Entrada del parking"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 4 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-llave-entrada.jpeg"
-            alt="Llave de entrada"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -201,19 +193,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-llave-entrada.jpeg"
+            alt="Llave de entrada"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 5 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-acceso.jpeg"
-            alt="Acceso interior"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -230,19 +222,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-acceso.jpeg"
+            alt="Acceso interior"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 6 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-plaza.jpeg"
-            alt="Plaza de garaje"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -257,19 +249,19 @@ export default function ParkingPage() {
 
           </div>
 
+          <Image
+            src="/images/parking-plaza.jpeg"
+            alt="Plaza de garaje"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
+
         </div>
 
         {/* TARJETA 7 */}
 
         <div className="bg-white rounded-3xl shadow-lg overflow-hidden mb-8">
-
-          <Image
-            src="/images/parking-llave-salida.jpeg"
-            alt="Llave de salida"
-            width={900}
-            height={600}
-            className="w-full h-auto"
-          />
 
           <div className="p-6">
 
@@ -300,6 +292,14 @@ export default function ParkingPage() {
             </div>
 
           </div>
+
+          <Image
+            src="/images/parking-llave-salida.jpeg"
+            alt="Llave de salida"
+            width={900}
+            height={600}
+            className="w-full h-auto"
+          />
 
         </div>
 
