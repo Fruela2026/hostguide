@@ -30,11 +30,7 @@ export default function ApartamentoPage() {
             Su alojamiento en {apartamento.ciudad}
           </p>
 
-
-          {/* ========================= */}
           {/* INFORMACIÓN PRINCIPAL */}
-          {/* ========================= */}
-
           <div className="grid grid-cols-2 gap-3 mt-6">
 
             {/* DIRECCIÓN */}
@@ -42,47 +38,39 @@ export default function ApartamentoPage() {
               <h2 className="font-semibold text-base text-slate-800">
                 📍 Dirección
               </h2>
-
               <p className="mt-2 text-sm text-gray-600">
                 Calle Fruela 14, 2º C
               </p>
             </div>
-
 
             {/* CAPACIDAD */}
             <div className="bg-white rounded-2xl shadow-sm p-4">
               <h2 className="font-semibold text-base text-slate-800">
                 👤 Capacidad máxima
               </h2>
-
               <p className="mt-2 text-sm text-gray-600">
                 Máximo 3 huéspedes. Todos los huéspedes deben hacer el registro de viajeros ante las autoridades
               </p>
             </div>
-
 
             {/* CHECK-IN / CHECK-OUT */}
             <div className="bg-white rounded-2xl shadow-sm p-4">
               <h2 className="font-semibold text-base text-slate-800">
                 🕐 Check-in / Check-out
               </h2>
-
               <p className="mt-2 text-sm text-gray-600">
                 Check-in: desde las 17:00h
               </p>
-
               <p className="mt-1 text-sm text-gray-600">
                 Check-out: antes de las 11:00h
               </p>
             </div>
-
 
             {/* CONTACTO */}
             <div className="bg-white rounded-2xl shadow-sm p-4">
               <h2 className="font-semibold text-base text-slate-800">
                 💬 Contacto
               </h2>
-
               <p className="mt-2 text-sm text-gray-600">
                 A través del chat de la plataforma de alquiler.
               </p>
@@ -90,11 +78,7 @@ export default function ApartamentoPage() {
 
           </div>
 
-
-          {/* ========================= */}
           {/* GOOGLE MAPS */}
-          {/* ========================= */}
-
           <a
             href="https://www.google.com/maps/search/?api=1&query=Calle+Fruela+14+Oviedo"
             target="_blank"
@@ -104,22 +88,53 @@ export default function ApartamentoPage() {
             📍 Cómo llegar con Google Maps
           </a>
 
+          {/* ADVERTENCIA GOOGLE MAPS */}
+          <div className="mt-5 bg-white rounded-2xl shadow-sm p-4 border border-red-200">
 
-          {/* ========================= */}
+            <h2 className="text-lg font-bold text-red-700">
+              ⚠️ IMPORTANTE: ERROR EN GOOGLE MAPS
+            </h2>
+
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+              Google Maps comete un error al enviarle a la dirección del apartamento. Entiende que es una calle de acceso restringido ya que así lo pone una señal en la entrada de la calle y le envía a un parking cercano.
+            </p>
+
+            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
+              Los huéspedes tienen acceso a la calle por lo que no deben seguir las indicaciones de Google Maps. Una vez bajada la Calle Marqués de Santacruz pueden girar directamente a la derecha como muestra la flecha roja de la imagen y evitar dar el rodeo que marcado de verde.
+            </p>
+
+            {/* FOTO ERROR GOOGLE MAPS */}
+            <div className="mt-4 overflow-hidden rounded-xl">
+              <Image
+                src="/images/google-maps-error.jpg"
+                alt="Error en las indicaciones de Google Maps"
+                width={800}
+                height={600}
+                className="w-full h-auto object-cover"
+              />
+            </div>
+
+            {/* FOTO RUTA CORRECTA */}
+            <div className="mt-4 overflow-hidden rounded-xl">
+              <Image
+                src="/images/google-maps-ruta-correcta.jpg"
+                alt="Ruta correcta para llegar al apartamento"
+                width={800}
+                height={600}
+                className="w-full h-auto object-cover"
+              />
+            </div>
+
+          </div>
+
           {/* CÓMO ACCEDER */}
-          {/* ========================= */}
-
           <div className="mt-10">
 
             <h2 className="text-2xl font-bold text-slate-800">
               🔑 Cómo acceder al apartamento
             </h2>
 
-
-            {/* ========================= */}
             {/* PUNTO 1 */}
-            {/* ========================= */}
-
             <div className="mt-7">
 
               <h3 className="text-lg font-bold text-slate-800">
@@ -129,7 +144,7 @@ export default function ApartamentoPage() {
               <p className="mt-2 text-sm text-gray-600 leading-relaxed">
                 El edificio está situado en la{" "}
                 <strong>Calle Fruela, número 14</strong>. Es un edificio
-                 justo al lado de un supermercado
+                justo al lado de un supermercado
                 llamado <strong>PrimaPrix</strong>, como se muestra en
                 la siguiente imagen.
               </p>
@@ -147,11 +162,7 @@ export default function ApartamentoPage() {
 
             </div>
 
-
-            {/* ========================= */}
             {/* PUNTO 2 */}
-            {/* ========================= */}
-
             <div className="mt-8">
 
               <h3 className="text-lg font-bold text-slate-800">
@@ -166,8 +177,6 @@ export default function ApartamentoPage() {
 
               <p className="mt-3 text-sm text-gray-600 leading-relaxed">
                 Ya dentro del edificio, suba las escaleras y acceda por la puerta de la izquierda.
-                
-                
               </p>
 
               {/* FOTO ENTRADA EDIFICIO 1 */}
@@ -188,7 +197,6 @@ export default function ApartamentoPage() {
                 llevará de forma más directa al apartamento.
               </p>
 
-              {/* IMPORTANTE: ANTES DE LA FOTO */}
               <p className="mt-3 text-sm text-gray-600 leading-relaxed">
                 <strong>Suba al segundo piso.</strong>
               </p>
@@ -206,11 +214,7 @@ export default function ApartamentoPage() {
 
             </div>
 
-
-            {/* ========================= */}
             {/* PUNTO 3 */}
-            {/* ========================= */}
-
             <div className="mt-8">
 
               <h3 className="text-lg font-bold text-slate-800">
@@ -254,11 +258,7 @@ export default function ApartamentoPage() {
 
             </div>
 
-
-            {/* ========================= */}
             {/* PUNTO 4 */}
-            {/* ========================= */}
-
             <div className="mt-8">
 
               <h3 className="text-lg font-bold text-slate-800">
@@ -268,8 +268,8 @@ export default function ApartamentoPage() {
               <p className="mt-2 text-sm text-gray-600 leading-relaxed">
                 Una vez dentro encontrará{" "}
                 <strong>dos juegos de llaves</strong> sobre la mesa
-                del comedor, en el salón. Cada juego de llaves está compuesto por una llave para el acceso al edificio 
-              y otra para la puerta del apartamento.
+                del comedor, en el salón. Cada juego de llaves está compuesto por una llave para el acceso al edificio
+                y otra para la puerta del apartamento.
               </p>
 
               <p className="mt-3 text-sm text-gray-600 leading-relaxed">
@@ -278,17 +278,11 @@ export default function ApartamentoPage() {
                 en caso de que vaya a hacer uso de él (Bajo petición)
               </p>
 
-              
-
             </div>
 
           </div>
 
-
-          {/* ========================= */}
           {/* VOLVER AL INICIO */}
-          {/* ========================= */}
-
           <Link
             href="/"
             className="block mt-10 rounded-2xl bg-slate-700 py-3 text-center text-white font-semibold hover:bg-slate-800 transition"
