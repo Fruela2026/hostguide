@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import { apartamento } from "../../data/apartamento";
@@ -87,46 +88,6 @@ export default function ApartamentoPage() {
           >
             📍 Cómo llegar con Google Maps
           </a>
-
-          {/* ADVERTENCIA GOOGLE MAPS */}
-          <div className="mt-5 bg-white rounded-2xl shadow-sm p-4 border border-red-200">
-
-            <h2 className="text-lg font-bold text-red-700">
-              ⚠️ IMPORTANTE: ERROR EN GOOGLE MAPS
-            </h2>
-
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Google Maps comete un error al enviarle a la dirección del apartamento. Entiende que es una calle de acceso restringido ya que así lo pone una señal en la entrada de la calle y le envía a un parking cercano.
-            </p>
-
-            <p className="mt-3 text-sm text-gray-600 leading-relaxed">
-              Los huéspedes tienen acceso a la calle por lo que no deben seguir las indicaciones de Google Maps. Una vez bajada la Calle Marqués de Santacruz pueden girar directamente a la derecha como muestra la flecha roja de la imagen y evitar dar el rodeo que marcado de verde.
-            </p>
-
-            {/* FOTO ERROR GOOGLE MAPS */}
-            <div className="mt-4 overflow-hidden rounded-xl">
-              <Image
-                src="/images/google-maps-error.jpg.jpeg"
-               
-                alt="Error en las indicaciones de Google Maps"
-                width={800}
-                height={600}
-                className="w-full h-auto object-cover"
-              />
-            </div>
-
-            {/* FOTO RUTA CORRECTA */}
-            <div className="mt-4 overflow-hidden rounded-xl">
-              <Image
-                src="/images/google-maps-ruta-correcta.jpg.jpeg"
-                alt="Ruta correcta para llegar al apartamento"
-                width={800}
-                height={600}
-                className="w-full h-auto object-cover"
-              />
-            </div>
-
-          </div>
 
           {/* CÓMO ACCEDER */}
           <div className="mt-10">
